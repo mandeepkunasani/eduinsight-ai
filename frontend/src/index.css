@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+  body { font-feature-settings: "cv11", "ss01"; }
+  ::selection { background: rgba(99, 102, 241, 0.35); }
+  * { scrollbar-width: thin; scrollbar-color: #2a3a63 transparent; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-white/[0.06] bg-navy-850/80 shadow-card backdrop-blur-sm; }
+  .card-pad { @apply p-5; }
+  .card-title { @apply text-sm font-semibold text-slate-100; }
+  .card-sub { @apply text-xs text-slate-400; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-3.5 py-2 text-sm font-medium transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-gradient-to-r from-blue-600 to-violet-600 text-white shadow-lg shadow-blue-900/30 hover:from-blue-500 hover:to-violet-500; }
+  .btn-ghost { @apply btn border border-white/10 bg-white/[0.03] text-slate-200 hover:bg-white/[0.07]; }
+  .btn-danger { @apply btn border border-red-500/30 bg-red-500/10 text-red-300 hover:bg-red-500/20; }
+  .input { @apply w-full rounded-xl border border-white/10 bg-navy-900 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-blue-500/60 focus:ring-2 focus:ring-blue-500/20; }
+  .label { @apply mb-1 block text-xs font-medium text-slate-400; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium; }
+  .tbl { @apply w-full text-left text-sm; }
+  .tbl th { @apply sticky top-0 z-10 whitespace-nowrap border-b border-white/[0.06] bg-navy-850 px-3 py-2.5 text-[11px] font-semibold uppercase tracking-wide text-slate-400; }
+  .tbl td { @apply whitespace-nowrap border-b border-white/[0.04] px-3 py-2.5 text-slate-300; }
+  .tbl tbody tr { @apply transition-colors hover:bg-white/[0.025]; }
+  .num { @apply font-mono tabular-nums; }
+  .tab { @apply rounded-lg px-3 py-1.5 text-sm font-medium text-slate-400 transition hover:text-slate-100; }
+  .tab-active { @apply bg-white/[0.07] text-white; }
+}
+
+.recharts-tooltip-wrapper { outline: none; }
+.recharts-cartesian-grid line { stroke: rgba(148, 163, 184, 0.08); }
+.recharts-text { fill: #94a3b8; font-size: 11px; }
+.fade-in { animation: fade 0.25s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }

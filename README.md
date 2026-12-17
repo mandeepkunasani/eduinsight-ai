@@ -4,6 +4,16 @@ ML PBL-II project — Unit 3 (K-Means, GMM/EM, Ward, PCA, cluster evaluation) an
 
 React + TypeScript + Tailwind + Recharts frontend · FastAPI + SQLAlchemy + Alembic backend · PostgreSQL · scikit-learn / SciPy / NumPy (HMM written from scratch).
 
+## Live demo
+
+| | |
+|---|---|
+| App | https://eduinsight-mandeep.netlify.app |
+| API | https://eduinsight-api-4gzo.onrender.com (docs at `/docs`) |
+| Demo login | admin@eduinsight.ai / Admin@12345 |
+
+Hosted on free tiers (Netlify + Render + Neon). The API sleeps when idle, so the first request after a break can take about a minute.
+
 ## Folder structure
 ```
 backend/
